@@ -1,0 +1,1 @@
+ C:\\Users\\tajud\\fluttertask\\send_me\\.dart_tool\\flutter_build\\e03cc739602aeb4cef6dcaa1b4aa35ef\\native_assets.json: 
