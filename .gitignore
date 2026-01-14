@@ -1,0 +1,21 @@
+# flutter / dart
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+build/
+
+# android
+android/java_pid*.hprof
+android/.gradle/
+android/local.properties
+
+# ide
+.dart-tool/
+.vscode/
+.idea/
+*.iml
+
+# macos / windows junk
+.DS_Store
+Thumbs.db
