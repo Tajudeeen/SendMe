@@ -1,21 +1,55 @@
-# flutter / dart
-.flutter-plugins
-.flutter-plugins-dependencies
+# Flutter/Dart/Pub related
+.dart_tool/
 .packages
 .pub-cache/
+.pub/
 build/
+flutter_*.png
+.flutter-plugins
+.flutter-plugins-dependencies
+.generated/
 
-# android
-android/java_pid*.hprof
+# Android
 android/.gradle/
+android/app/build/
+android/build/
 android/local.properties
+android/*.iml
 
-# ide
-.dart-tool/
+# iOS
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/build/
+ios/Podfile.lock
+ios/*.xcworkspace
+ios/*.xcuserdata
+
+# Xcode
+*.xcuserdata
+*.xccheckout
+*.xcodeproj/project.xcworkspace/
+*.xcscmblueprint
+
+# VS Code
 .vscode/
+
+# IntelliJ / Android Studio
 .idea/
 *.iml
+*.ipr
+*.iws
+.gradle/
 
-# macos / windows junk
-.DS_Store
-Thumbs.db
+# Others
+*.log
+*.lock
+*.tmp
+*.swp
+*.DS_Store
+
+# Generated files
+pubspec.lock
